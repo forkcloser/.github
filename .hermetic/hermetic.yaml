@@ -22,5 +22,5 @@ packages:
     registry: local
   # --- toolchain + binary-release tools (standard registry, aqua-verified) ---
   - name: mikefarah/yq@v4.54.3
-  - name: golang/go@go1.27.4
+  - name: golang/go@go1.27.5
   - import: ../.limen/hermetic.yaml
