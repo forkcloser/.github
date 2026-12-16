@@ -21,6 +21,6 @@ packages:
   - name: farcloser/limen@v0.34.0 # renovate: depName=farcloser/limen
     registry: local
   # --- toolchain + binary-release tools (standard registry, aqua-verified) ---
-  - name: mikefarah/yq@v4.54.3
+  - name: mikefarah/yq@v4.55.1
   - name: golang/go@go1.27.5
   - import: ../.limen/hermetic.yaml
