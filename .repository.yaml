@@ -1,0 +1,12 @@
+description: "Organization profile and the community health files every Forkcloser repository inherits: upstream-first contributing, a security policy that separates upstream flaws from ours, issue and PR templates."
+topics:
+  - code-of-conduct
+  - community-health-files
+  - contributing-guidelines
+  - dco
+  - forks
+  - issue-templates
+  - organization-profile
+  - pull-request-template
+  - security-policy
+  - upstream-first
